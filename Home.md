@@ -20,4 +20,6 @@ ______________
 ![](/Users/gianmarcobergonzini/Documents/GitHub/labmod17_ex1/img/tutorial/4 caphole.png)
 
 CapHole:
+ho utilizzato il comando CapHole per riempire il buco posteriore del manico, è un comando che in automatico "chiude" parti aperte, come si vede in figura. E' il metodo più semplice per chiudere questi spazi vuoti. 
 
+_____________
