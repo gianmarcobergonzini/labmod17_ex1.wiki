@@ -42,30 +42,34 @@ _____________
 ### la forma della testa è riconducibile a una sfera, lavorando anche qui in simmetria e posizionando la vista frontale di questa sfera, con il comando editable poly e selezionando i vertici, ho cancellato 3/4 della sfera, lasciando solo il quarto necessario per modellare la testa del modello. Spostando e cancellando i vertici e le "linee" in editable poly ho creato la forma grezza della testa del modello. Come per il manico vado a modellare con diversi strumenti che funzionano come livelli modificabili in successione. 
 
 _____________
-https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tutorial/6%20shell.png
 
 ## Shell:
+
+![6](https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tutorial/6%20shell.png)
 
 ### Shell mi consente di creare lo spessore della testa del modello. Modificando i parametri dello strumento è possibile aumentare o diminuire tale spessore.
 
 ____________
-https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tutorial/7%20%20weld.png
 
 ## Weld: 
+
+![7](https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tutorial/7%20%20weld.png)
 
 ### questo comando mi consente di smussare gli angoli dei denti della testa dell'oggetto (come in figura), genera ulteriori "Edge" che incurvano l'angolo di ogni dente dell'oggetto
 
 ____________
-https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tutorial/8%20simmetry.png
 
 ## simmetry: 
+
+![8](https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tutorial/8%20simmetry.png)
 
 ### come per il manico anche in questo caso avendo lavorato per simmetria, il comando serve a creare la forma totale della testa  
 
 ____________
-https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tutorial/9%20totale.png
 
 ## forma totale:
+
+![9](https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tutorial/9%20totale.png)
 
 ### ora ho due oggetti, la testa e il manico, oggetti modificabili ulteriormente grazie ai livelli di comando creati precedentemente. 
 
