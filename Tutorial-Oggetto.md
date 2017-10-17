@@ -63,8 +63,8 @@ https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tu
 ____________
 https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tutorial/9%20totale.png
 
-forma totale:
+## forma totale:
 
-ora ho due oggetti, la testa e il manico, oggetti modificabili ulteriormente grazie ai livelli di comando creati precedentemente. 
+### ora ho due oggetti, la testa e il manico, oggetti modificabili ulteriormente grazie ai livelli di comando creati precedentemente. 
 
 ____________
