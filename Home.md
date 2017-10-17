@@ -1,3 +1,7 @@
+TUTORIAL OGGETTO:
+
+Modellazione del Manico:
+
 ![](/Users/gianmarcobergonzini/Documents/GitHub/labmod17_ex1/img/tutorial/1 partendo da un piano....png)
 
 Editable Poly:
@@ -23,3 +27,9 @@ CapHole:
 ho utilizzato il comando CapHole per riempire il buco posteriore del manico, è un comando che in automatico "chiude" parti aperte, come si vede in figura. E' il metodo più semplice per chiudere questi spazi vuoti. 
 
 _____________
+
+Modellazione dela testa dell'oggetto: 
+
+/Users/gianmarcobergonzini/Documents/GitHub/labmod17_ex1/img/tutorial/5 partendo da una sfera.png
+
+Sfera e Editable Poly
