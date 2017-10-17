@@ -15,28 +15,29 @@ _______________
 ### Avendo modellato il manico in simmetria, quindi solo la parte destra (o sinistra, a scelta), ho utilizzato il comando simmetry per “specchiare” il piano modellato creato. Nei parametri del comando troverai l'asse o il piano di simmetria, il mio è asse x perché ho posizionato inizialmente l'oggetto ungo l'asse x, quindi l'impostazione cambia a seconda di come hai disposto il piano all'inizio, se verso l'asse x l'asse di simmetria è x, se verso y l'asse è y e se verso z (scelta poco pratica) verso z. 
 
 _______________
-https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tutorial/3%20turbosmooth.png
 
 ## TurboSmooth:
+
+![3](https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tutorial/3%20turbosmooth.png)
 
 ### Ora ho quindi la forma grezza del manico, utilizzo il comando Turbo Smooth per arrotondare gli spigoli e creare quindi una forma più fedele del manico. Questo strumento aggiunge spigoli alla forma creata, "smussandone" così gli angoli e arrotondandone la forma; è possibile modificare l'intensità di spigoli aggiunti nel primo parametro modificabile dello strumento. 
 
 ______________
-https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tutorial/4%20caphole.png
 
 ## CapHole:
 
-### ho utilizzato il comando CapHole per riempire il buco posteriore del manico, è un comando che in automatico "chiude" parti aperte, come si vede in figura. E' il metodo più semplice per chiudere questi spazi vuoti. 
+![4](https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tutorial/4%20caphole.png)
 
-### Avendo quindi più livelli di comandi utilizzati è facilmente possibile modificare la forma iniziale spegnendo gli strumenti sovrastanti e andando a selezionare il livello interessato. 
+### ho utilizzato il comando CapHole per riempire il buco posteriore del manico, è un comando che in automatico "chiude" parti aperte, come si vede in figura. E' il metodo più semplice per chiudere questi spazi vuoti. Avendo quindi più livelli di comandi utilizzati è facilmente possibile modificare la forma iniziale spegnendo gli strumenti sovrastanti e andando a selezionare il livello interessato. 
 
 _____________
 
 # Modellazione della testa dell'oggetto: 
 
-https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tutorial/5%20partendo%20da%20una%20sfera.png
 
 ## Sfera e Editable Poly:
+
+![5](https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tutorial/5%20partendo%20da%20una%20sfera.png)
 
 ### la forma della testa è riconducibile a una sfera, lavorando anche qui in simmetria e posizionando la vista frontale di questa sfera, con il comando editable poly e selezionando i vertici, ho cancellato 3/4 della sfera, lasciando solo il quarto necessario per modellare la testa del modello. Spostando e cancellando i vertici e le "linee" in editable poly ho creato la forma grezza della testa del modello. Come per il manico vado a modellare con diversi strumenti che funzionano come livelli modificabili in successione. 
 
