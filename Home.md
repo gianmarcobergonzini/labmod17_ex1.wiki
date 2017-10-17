@@ -2,7 +2,7 @@ TUTORIAL OGGETTO:
 
 Modellazione del Manico:
 
-![](/Users/gianmarcobergonzini/Documents/GitHub/labmod17_ex1/img/tutorial/1 partendo da un piano....png)
+https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tutorial/1%20partendo%20da%20un%20piano....png
 
 Editable Poly:
 
