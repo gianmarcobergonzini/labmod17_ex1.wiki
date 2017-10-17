@@ -41,4 +41,14 @@ _____________
 https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tutorial/6%20shell.png
 
 Shell:
-Shell mi consente di creare lo spessore della testa del modello. Modificando i parametri dello strumento è possibile aumentare o diminuire tale spessore. 
+Shell mi consente di creare lo spessore della testa del modello. Modificando i parametri dello strumento è possibile aumentare o diminuire tale spessore.
+
+____________
+https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tutorial/7%20%20weld.png
+
+Weld: 
+questo comando mi consente di smussare gli angoli dei denti della testa dell'oggetto (come in figura), genera ulteriori "Edge" 
+https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tutorial/8%20simmetry.png
+
+simmetry: 
+come per il manico anche in questo caso avendo lavorato per simmetria, il comando serve a creare la forma totale della testa  
