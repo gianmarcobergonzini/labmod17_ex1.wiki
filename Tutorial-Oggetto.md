@@ -30,7 +30,7 @@ Avendo quindi più livelli di comandi utilizzati è facilmente possibile modific
 
 _____________
 
-Modellazione dela testa dell'oggetto: 
+Modellazione della testa dell'oggetto: 
 
 https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tutorial/5%20partendo%20da%20una%20sfera.png
 
