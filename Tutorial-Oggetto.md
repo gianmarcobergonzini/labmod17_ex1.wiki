@@ -67,3 +67,5 @@ https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tu
 forma totale:
 
 ora ho due oggetti, la testa e il manico, oggetti modificabili ulteriormente grazie ai livelli di comando creati precedentemente. 
+
+____________
