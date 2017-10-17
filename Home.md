@@ -26,10 +26,19 @@ https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tu
 CapHole:
 ho utilizzato il comando CapHole per riempire il buco posteriore del manico, è un comando che in automatico "chiude" parti aperte, come si vede in figura. E' il metodo più semplice per chiudere questi spazi vuoti. 
 
+Avendo quindi più livelli di comandi utilizzati è facilmente possibile modificare la forma iniziale spegnendo gli strumenti sovrastanti e andando a selezionare il livello interessato. 
+
 _____________
 
 Modellazione dela testa dell'oggetto: 
 
-/Users/gianmarcobergonzini/Documents/GitHub/labmod17_ex1/img/tutorial/5 partendo da una sfera.png
+https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tutorial/5%20partendo%20da%20una%20sfera.png
 
-Sfera e Editable Poly
+Sfera e Editable Poly:
+la forma della testa è riconducibile a una sfera, lavorando anche qui in simmetria e posizionando la vista frontale di questa sfera, con il comando editable poly e selezionando i vertici, ho cancellato 3/4 della sfera, lasciando solo il quarto necessario per modellare la testa del modello. Spostando e cancellando i vertici e le "linee" in editable poly ho creato la forma grezza della testa del modello. Come per il manico vado a modellare con diversi strumenti che funzionano come livelli modificabili in successione. 
+
+_____________
+https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tutorial/6%20shell.png
+
+Shell:
+Shell mi consente di creare lo spessore della testa del modello. Modificando i parametri dello strumento è possibile aumentare o diminuire tale spessore. 
