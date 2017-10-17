@@ -15,7 +15,7 @@ Simmetry:
 Avendo modellato il manico in simmetria, quindi solo la parte destra (o sinistra, a scelta), ho utilizzato il comando simmetry per “specchiare” il piano modellato creato. Nei parametri del comando troverai l'asse o il piano di simmetria, il mio è asse x perché ho posizionato inizialmente l'oggetto ungo l'asse x, quindi l'impostazione cambia a seconda di come hai disposto il piano all'inizio, se verso l'asse x l'asse di simmetria è x, se verso y l'asse è y e se verso z (scelta poco pratica) verso z. 
 
 _______________
-![](/Users/gianmarcobergonzini/Documents/GitHub/labmod17_ex1/img/tutorial/3 turbosmooth.png)
+https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tutorial/3%20turbosmooth.png
 
 TurboSmooth:
 Ora ho quindi la forma grezza del manico, utilizzo il comando Turbo Smooth per arrotondare gli spigoli e creare quindi una forma più fedele del manico. Questo strumento aggiunge spigoli alla forma creata, "smussandone" così gli angoli e arrotondandone la forma; è possibile modificare l'intensità di spigoli aggiunti nel primo parametro modificabile dello strumento. 
