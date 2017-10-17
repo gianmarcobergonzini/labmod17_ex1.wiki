@@ -47,8 +47,16 @@ ____________
 https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tutorial/7%20%20weld.png
 
 Weld: 
-questo comando mi consente di smussare gli angoli dei denti della testa dell'oggetto (come in figura), genera ulteriori "Edge" 
+questo comando mi consente di smussare gli angoli dei denti della testa dell'oggetto (come in figura), genera ulteriori "Edge" che incurvano l'angolo di ogni dente dell'oggetto
+
+____________
 https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tutorial/8%20simmetry.png
 
 simmetry: 
 come per il manico anche in questo caso avendo lavorato per simmetria, il comando serve a creare la forma totale della testa  
+
+____________
+https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tutorial/9%20totale.png
+
+forma totale:
+ora ho due oggetti, la testa e il manico, oggetti modificabili ulteriormente grazie ai livelli di comando creati precedentemente. 
