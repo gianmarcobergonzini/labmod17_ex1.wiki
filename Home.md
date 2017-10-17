@@ -21,7 +21,7 @@ TurboSmooth:
 Ora ho quindi la forma grezza del manico, utilizzo il comando Turbo Smooth per arrotondare gli spigoli e creare quindi una forma più fedele del manico. Questo strumento aggiunge spigoli alla forma creata, "smussandone" così gli angoli e arrotondandone la forma; è possibile modificare l'intensità di spigoli aggiunti nel primo parametro modificabile dello strumento. 
 
 ______________
-![](/Users/gianmarcobergonzini/Documents/GitHub/labmod17_ex1/img/tutorial/4 caphole.png)
+https://raw.githubusercontent.com/gianmarcobergonzini/labmod17_ex1/master/img/tutorial/4%20caphole.png
 
 CapHole:
 ho utilizzato il comando CapHole per riempire il buco posteriore del manico, è un comando che in automatico "chiude" parti aperte, come si vede in figura. E' il metodo più semplice per chiudere questi spazi vuoti. 
